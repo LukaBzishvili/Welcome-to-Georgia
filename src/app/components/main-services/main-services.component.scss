@@ -1,0 +1,322 @@
+.service-cont{
+    padding-top: 40px;
+    background-color: black;
+    width: 100%;
+    min-height: 100vh;
+    height: fit-content;
+    h2{
+        color: white;
+        font-size: 50px;
+        font-weight: 500;
+        width: 100%;
+        text-align: center;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 50px;
+        &:before{
+            position: absolute;
+            content: "";
+            // left: 0;
+            align-self: center;
+            bottom: -20px;
+            background-color: #FFD2BF;
+            height: 7px;
+            width: 5%;
+        }
+    }
+    .service-comment{
+        color: rgb(226, 219, 219);
+        width: 40%;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .services{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        width: 100%;
+        padding: 40px 0;
+        gap: 10px;
+        .service-box{
+            cursor: pointer;
+            margin: 10px;
+            img{
+                border-radius: 100%;
+                padding: 3px;
+                border: 2px dotted #FFD2BF;
+                width: 200px;
+            }
+            h4{
+                color: #FFD2BF;
+                text-align: center;
+                margin-top: 20px;
+                font-size:18px;
+                font-weight: 700;
+            }
+        }
+    }
+    .bottom-image{
+        width: 100%;
+        height: auto;
+        img{
+            width: 100%;
+        }
+    }
+
+    .guide-cont{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: row;
+        .guides-info{
+            box-sizing: border-box;
+            padding: 30px;
+            width: 100%;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            flex-direction: column;
+            h4{
+                color: white;
+                font-size: 50px;
+                font-weight: 700;
+                width: 100%;
+                width: fit-content;
+                text-align: center;
+                position: relative;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                margin-bottom: 50px;
+                &:before{
+                    position: absolute;
+                    content: "";
+                    // left: 0;
+                    align-self: center;
+                    bottom: -20px;
+                    background-color: #FFD2BF;
+                    height: 7px;
+                    width: 50%;
+                }
+            }
+            .guides{
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                gap: 40px;
+                .guide{
+                    display: flex;
+                    align-items: center;
+                    justify-content: flex-start;
+                    flex-direction: column;
+                    width: 250px;
+                    padding: 20px;
+                    height: 150px;
+                    .guide-top{
+                        display: flex;
+                        align-items: center;
+                        justify-content: flex-start;
+                        gap: 20px;
+                        flex-direction: row;
+                        height: 69px;
+                        img{
+                            border-radius: 100%;
+                        }
+                        span{
+                            color: white;
+                        }
+                        p{
+                            color: rgb(216, 215, 215);
+                            margin: 0;
+                        }
+                    }
+                    .guide-bottom{
+                        width: 100%;
+                        p{
+                            margin: 0;
+                            width: 100%;
+                            text-align: start;
+                            padding: 20px 0;
+                            color: white;
+                        }
+                    }
+                }
+            }
+            .book-now-cont{
+                margin-top: 20px;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                button{
+                    border: 2px solid #CC2D41;
+                    padding: 14px 26px;
+                    border-radius: 30px;
+                    background-color: transparent;
+                    color: white;
+                }
+            }
+        }
+        .trails{
+            box-sizing: border-box;
+            width: 100%;
+            height: 100%;
+            min-height: 320px;
+            padding: 30px;
+            h4{
+                color: white;
+                font-size: 50px;
+                font-weight: 700;
+                width: 100%;
+                width: fit-content;
+                text-align: center;
+                position: relative;
+                display: flex;
+                align-items: center;
+                justify-content: flex-start;
+                margin-bottom: 50px;
+                &:before{
+                    position: absolute;
+                    content: "";
+                    // left: 0;
+                    align-self: center;
+                    bottom: -20px;
+                    background-color: #FFD2BF;
+                    height: 7px;
+                    width: 50%;
+                }
+            }
+            .trails-info{
+                width: 100%;
+                .trails-comment{
+                    text-align: start;
+                    color: white;
+                }
+                .trails-bottom{
+                    display: flex;
+                    align-items: center;
+                    justify-content: flex-start;
+                    gap: 40px;
+                    margin-top: 30px;
+                    .box{
+                        span{
+                            color: white;
+                            font-weight: 600;
+                            font-size: 18px;
+                        }
+                        .distance{
+                            color: rgb(193, 191, 191);
+                            margin: 5px 0;
+                        }
+                        .time{
+                            color: rgb(193, 191, 191);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 1100px) {
+    .service-cont{
+        .guide-cont{
+            flex-direction: column;
+            max-width: 100%;
+            .guides-info{
+                align-items: center;
+                justify-content: space-between;
+                h4{
+                    align-items: center;
+                    justify-content: center;
+                }
+                .guides{
+                    align-items: center;
+                    justify-content: center;
+                }
+                .book-now-cont{
+                    align-items: center;
+                    justify-content: center;
+                }
+            }
+            .trails{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                h4{
+                    align-items: center;
+                    justify-content: center;
+                }
+                .trails-info{
+                    .trails-comment{
+                        text-align: center;
+                    }
+                    .trails-bottom{
+                        align-items: center;
+                        justify-content: center;
+                        gap: 100px;
+                        .box{
+                            text-align: center;
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+}
+
+
+@media only screen and (max-width: 600px) {
+    .service-cont{
+        .guide-cont{
+            .guides-info{
+                h4{
+                }
+                .guides{
+                    .guide{
+                        height: 200px;
+                        .guide-top{
+                            flex-direction: column;
+                            .guide-info-text{
+                                span{
+                                    text-align: center; font-size: 18px;
+                                }
+                                p{
+                                    text-align: center;
+                                }
+                            }
+                        }
+                        .guide-bottom{
+                            margin-top: 50px;
+                            p{
+                                text-align: center;
+                            }
+                        }
+                    }
+                }
+                .book-now-cont{
+                }
+            }
+            .trails{
+                h4{
+                }
+                .trails-info{
+                    .trails-comment{
+                    }
+                    .trails-bottom{
+                        .box{
+                        }
+                    }
+
+                }
+            }
+        }
+    }
+}

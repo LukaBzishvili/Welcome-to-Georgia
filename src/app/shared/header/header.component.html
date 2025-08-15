@@ -1,0 +1,44 @@
+<header>
+  <div class="header-cont" [class.scrolled]="isScrolled">
+    <a href="#" class="logo-cont">
+      <img src="assets/images/logo.png" alt="logo" />
+    </a>
+    <div
+      (click)="changeMobileState()"
+      [class]="isOpened ? 'mobile-button isOpened' : 'mobile-button'"
+    >
+      <div class="line"></div>
+      <div class="line"></div>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+    <div [class]="isOpened ? 'header-nav opened' : 'header-nav'">
+      <nav>
+        <div>
+          <div (click)="changeMobileState()" class="mobile-button-in">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+          </div>
+        </div>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li class="book-now"><a href="#">Book Now</a></li>
+          <li *ngIf="isLogged">
+            <button (click)="navigate('/profile')">
+              <img src="../../../assets/icons/profile.png" alt="exit" />
+            </button>
+          </li>
+          <li *ngIf="isLogged">
+            <button (click)="logOut()">
+              <img src="../../../assets/icons/exit.png" alt="exit" />
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>

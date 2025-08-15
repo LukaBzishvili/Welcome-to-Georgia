@@ -1,0 +1,173 @@
+header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    .header-cont{
+        width: 100%;
+        max-width: 1700px;
+        position: fixed;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        // left: 0;
+        box-sizing: border-box;
+        padding: 15px 26px;
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        z-index: 12;
+        transition: background-color 0.3s ease-in-out;
+        &.scrolled{
+            background-color: rgba(0, 0, 0, 0.758);
+        }
+        .logo-cont{
+            padding: 10px 17px;
+            background-color: white;
+            border-radius: 7px;
+            img{
+                width: 210px;
+            }
+        }
+        .mobile-button{
+            display: none;
+            cursor: pointer;
+            position: absolute;
+            top: 33px;
+            right: 40px;
+            width: 50px;
+            height: fit-content;
+            border-radius: 2px;
+            overflow: hidden;
+            transition: opacity 0.3s ease-in-out;
+            .line{
+                width: 100%;
+                height: 5px;
+                background-color: white;
+                margin-bottom: 5px;
+            }
+        }
+        .header-nav{
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            nav{
+                position: relative;
+                width: 100%;
+                .mobile-button-in{
+                    display: none;
+                    cursor: pointer;
+                    width: 50px;
+                    height: fit-content;
+                    border-radius: 2px;
+                    overflow: hidden;
+                    .line{
+                        width: 100%;
+                        height: 5px;
+                        background-color: white;
+                        margin-bottom: 5px;
+                    }
+                }
+                ul{
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: flex-end;
+                    flex-direction: row;
+                    gap: 20px;
+                    li{
+                        list-style-type: none;
+                        a{
+                            text-decoration: none;
+                            color: white;
+                            font-size: 18px;
+                        }
+                        button{
+                            display: flex;
+                            font-size: 18px;
+                            border: none;
+                            padding: 10px 14px;
+                            // background-color: rgba(0, 0, 0, 0.622);
+                            border-radius: 7px;
+                            cursor: pointer;
+                            img{
+                                background-color: transparent;
+                                width: 20px;
+                                margin: 0 auto;
+                            }
+                        }
+                    }
+                    .book-now{
+                        padding: 10px;
+                        background-color: black;
+                        border-radius: 7px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 768px){
+    header{
+        .header-cont{
+            .mobile-button{
+            display: block;
+        }
+        .header-nav{
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 0;
+            overflow: hidden;
+            transition: width 0.9s ease-in-out;
+            nav{
+                padding: 50px 20px 0 20px;
+                background-color: rgba(0, 0, 0, 0.489);
+                height: 100vh;
+                .mobile-button-in{
+                    display: block;
+                    margin-left: 79%;
+                    margin-bottom: 50px;
+                }
+                ul{
+                    flex-direction: column;
+                }
+            }
+        }
+            .header-nav.opened{
+                width: 50%;
+                overflow: hidden;
+            }
+            .mobile-button.isOpened{
+                opacity: 0;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 500px){
+    header{
+            .header-cont{
+                .logo-cont{
+                img{
+                    width: 130px;
+                }
+            }
+            .mobile-button{
+                top: 24px;
+            }
+            .header-nav.opened{
+                width: 100%;
+            }
+            .header-nav{
+                nav{
+                    background-color: rgba(0, 0, 0, 0.811);
+                }
+            }
+        }
+    }
+}

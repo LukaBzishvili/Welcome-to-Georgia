@@ -1,0 +1,163 @@
+<section class="sign-in-container">
+  <div class="sign-in-form-container">
+    <div class="logo">
+      <img src="../../../assets/images/logo.png" alt="logo" />
+    </div>
+    <div *ngIf="registerFormOpen" class="authorization-container">
+      <div class="sign-in">
+        <h2>Sign Up</h2>
+        <p>
+          Already have an account?
+          <span (click)="changeFormState()">Sign In</span>
+        </p>
+      </div>
+      <div class="form-list">
+        <form action="">
+          <div class="email-cont">
+            <label
+              [class]="
+                inputFocus.email ? 'email-label is-clicked' : 'email-label'
+              "
+              for="email"
+              >Email address</label
+            >
+            <img src="../../../assets/icons/email.svg" alt="icon" />
+            <input
+              #emailInput
+              (focus)="onFocus('email', $event)"
+              (blur)="onBlur('email', $event)"
+              type="email"
+              id="email"
+            />
+          </div>
+          <div class="password-cont">
+            <label
+              [class]="
+                inputFocus.password
+                  ? 'password-label is-clicked'
+                  : 'password-label'
+              "
+              for="password"
+              >Password</label
+            >
+            <img src="../../../assets/icons/lock.svg" alt="icon" />
+            <input
+              #passwordInput
+              (focus)="onFocus('password', $event)"
+              (blur)="onBlur('password', $event)"
+              type="password"
+              id="password"
+            />
+          </div>
+        </form>
+      </div>
+      <button class="login-btn" (click)="registerUser()">Register</button>
+    </div>
+    <div *ngIf="!registerFormOpen" class="authorization-container">
+      <div class="sign-in">
+        <h2>Sign in</h2>
+        <p>
+          Don't have an account yet?
+          <span (click)="changeFormState()">Create an account</span>
+        </p>
+      </div>
+      <div class="other">
+        <div class="google-sign" (click)="googleSignIn()">
+          <img src="../../../assets/icons/ic_google 1.png" alt="google" />
+          <button>Continue with Google</button>
+        </div>
+        <!-- <div class="facebook-sign" (click)="facebookSignIn()">
+            <img
+              src="../../../assets/icons/ic-facebbook.png"
+              alt="facebook"
+            /><button>Continue with Facebook</button>
+          </div>
+          <div class="apple-sign" (click)="appleSignIn()">
+            <img
+              src="../../../assets/icons/mingcute_apple-fill.png"
+              alt="apple"
+            /><button>Continue with Apple</button>
+          </div> -->
+      </div>
+      <div class="lines">
+        <div class="line"></div>
+        <span>OR</span>
+        <div class="line"></div>
+      </div>
+      <div class="form-list">
+        <form action="">
+          <div class="email-cont">
+            <label
+              [class]="
+                inputFocus.email ? 'email-label is-clicked' : 'email-label'
+              "
+              for="email"
+              >Email address</label
+            >
+            <img src="../../../assets/icons/email.svg" alt="icon" />
+            <input
+              #emailInput
+              (focus)="onFocus('email', $event)"
+              (blur)="onBlur('email', $event)"
+              type="email"
+              id="email"
+            />
+          </div>
+          <div class="password-cont" *ngIf="!forgotPassOpen">
+            <label
+              [class]="
+                inputFocus.password
+                  ? 'password-label is-clicked'
+                  : 'password-label'
+              "
+              for="password"
+              >Password</label
+            >
+            <img src="../../../assets/icons/lock.svg" alt="icon" />
+            <input
+              #passwordInput
+              (focus)="onFocus('password', $event)"
+              (blur)="onBlur('password', $event)"
+              type="password"
+              id="password"
+            />
+          </div>
+        </form>
+      </div>
+      <div class="forgot-cont">
+        <button
+          *ngIf="forgotPassOpen"
+          class="go-back"
+          (click)="forgotPassOpen = false"
+        >
+          Go Back
+        </button>
+        <button class="forgot-password" (click)="setForgotPass()">
+          Forgot Password?
+        </button>
+      </div>
+      <button
+        class="login-btn"
+        (click)="forgotPassOpen ? resetPassword() : loginUser()"
+      >
+        {{ forgotPassOpen ? "Reset Password" : "Login" }}
+      </button>
+    </div>
+  </div>
+  <div class="sign-in-right">
+    <img
+      src="https://scontent.ftbs5-2.fna.fbcdn.net/v/t39.30808-6/476886591_1171803584314194_6906164201608545084_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=127cfc&_nc_ohc=22vlr9MTGlkQ7kNvwGkwPVs&_nc_oc=AdldbYi1aM6ri4VVI1uyeMJmf3o3myV7k0maY178gfoB30pGea_iVcjmsdbAUrslKl0&_nc_zt=23&_nc_ht=scontent.ftbs5-2.fna&_nc_gid=EYG8I2jyfQiUqLe6EpC0rw&oh=00_AfU7Dl0jd75UTW2b71d7we_NpoRsdB_TenJs9dDfC3mO7g&oe=68979D42"
+      alt="background image"
+      class="back-image"
+    />
+    <div class="right-text">
+      <h1>Hiking the Ancient USHBA</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque congue
+        ipsum quis porta ornare. Quisque in venenatis enim, quis viverra arcu.
+        Nulla ut mollis quam. Lorem ipsum dolor sit amet, consectetur adipiscing
+        elit.
+      </p>
+    </div>
+  </div>
+</section>

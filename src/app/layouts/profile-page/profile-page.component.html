@@ -1,0 +1,72 @@
+<section class="profile-cont">
+  <div class="profile-content">
+    <div class="profile-top">
+      <div class="top-pfp">
+        <div class="top-left">
+          <label for="upload_image" class="upload_wrapper">
+            <input
+              #imageInput
+              type="file"
+              id="upload_image"
+              accept="image/*"
+              class="upload_image"
+              (change)="showImage()"
+            />
+            <button class="upload_button">📤 Upload</button>
+          </label>
+          <img
+            [src]="
+              imageURL || user1?.photoURL || '../../../assets/icons/profile.png'
+            "
+            alt="profile"
+            width="48"
+            height="48"
+          />
+
+          <!-- || '../../../assets/icons/profile.png' -->
+          <!-- <img
+            [src]="
+              user1.photoURL
+                ? user1.photoURL
+                : '../../../assets/icons/profile.png'
+            "
+            alt="image"
+          /> -->
+          <div class="top-email">
+            <span>{{ user1?.displayName }}</span>
+            <p>{{ user1?.email }}</p>
+          </div>
+        </div>
+        <div class="top-right">
+          <a href="#">Go Back</a>
+        </div>
+      </div>
+    </div>
+    <div class="profile-details">
+      <div class="detail-box">
+        <h4>Name</h4>
+        <!-- <span>{{ user1.displayName || "Add Name" }}</span> -->
+        <input
+          #nameInput
+          type="text"
+          [value]="user1?.displayName || 'Add Name'"
+        />
+      </div>
+      <div class="detail-box">
+        <h4>Email</h4>
+        <input #emailInput type="text" [value]="user1?.email" />
+      </div>
+      <!-- <div class="detail-box">
+        <h4>Phone Number</h4>
+        <input
+          #phoneInput
+          type="text"
+          [value]="user1?.phoneNumber || 'Add Number'"
+        />
+      </div> -->
+    </div>
+    <div class="profile-save">
+      <button (click)="updateCredentials()">Save Changes</button>
+    </div>
+  </div>
+</section>
