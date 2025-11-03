@@ -126,7 +126,7 @@ header{
             transition: width 0.9s ease-in-out;
             nav{
                 padding: 50px 20px 0 20px;
-                background-color: rgba(0, 0, 0, 0.489);
+                background-color: rgba(0, 0, 0, 0.973);
                 height: 100vh;
                 .mobile-button-in{
                     display: block;
@@ -135,11 +135,32 @@ header{
                 }
                 ul{
                     flex-direction: column;
+                    li{
+                        width: 100%;
+                        border-bottom: 1px solid white;
+                        height: 50px;
+                        a{
+                            font-size: 35px;
+                        }
+                        button{
+                            width: 100%;
+                            padding: 5px 0;
+                            img{
+                                height: 50px;
+                                width: 50px;
+                            }
+                        }
+                    }
+                    .book-now{
+                        background-color: transparent;
+                        padding: 0;
+                        border-radius: 0;
+                    }
                 }
             }
         }
             .header-nav.opened{
-                width: 50%;
+                width: 100%;
                 overflow: hidden;
             }
             .mobile-button.isOpened{
@@ -165,7 +186,7 @@ header{
             }
             .header-nav{
                 nav{
-                    background-color: rgba(0, 0, 0, 0.811);
+                    background-color: rgb(0, 0, 0);
                 }
             }
         }
